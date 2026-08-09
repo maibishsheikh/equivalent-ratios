@@ -1,0 +1,197 @@
+.play-wrap {
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(4px, 0.8vh, 8px);
+  padding: clamp(6px, 1vh, 12px);
+  overflow: hidden;
+  box-sizing: border-box;
+  z-index: 1;
+  position: relative;
+  align-items: center;
+}
+
+/* ─── Topic Badge (Top Pink Floating Pill) ────────────────────────────── */
+.play-topic-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(135deg, #ff4b72, #ff2a55);
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(0.78rem, 0.95vw, 0.88rem);
+  padding: 4px 16px;
+  border-radius: 40px;
+  margin: 0 auto;
+  box-shadow: 0 4px 14px rgba(255, 42, 85, 0.35);
+  flex-shrink: 0;
+}
+
+.topic-icon {
+  font-size: 1rem;
+}
+
+/* ─── HUD Stats Row (Stars & Streak Pills) ───────────────────────────── */
+.play-hud-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 660px;
+  margin: 0 auto;
+  flex-shrink: 0;
+}
+
+.hud-pill {
+  background: rgba(30, 25, 60, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 30px;
+  padding: 4px 14px;
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(0.8rem, 0.95vw, 0.9rem);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.hud-pill-icon {
+  font-size: 1rem;
+}
+
+/* ─── Progress Line Track ────────────────────────────────────────────────── */
+.play-progress-container {
+  width: 100%;
+  max-width: 660px;
+  margin: 0 auto;
+  flex-shrink: 0;
+}
+
+.play-progress-labels {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3px;
+  color: rgba(255, 255, 255, 0.65);
+  font-family: var(--font-display);
+  font-size: clamp(0.72rem, 0.85vw, 0.8rem);
+  font-weight: 700;
+}
+
+.play-progress-bar-track {
+  width: 100%;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.play-progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #7c4dff, #b388ff);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.play-question-area {
+  flex: 1;
+  width: 100%;
+  max-width: 660px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.xp-toast {
+  position: fixed;
+  top: 75px;
+  right: 18px;
+  z-index: 400;
+  background: linear-gradient(135deg, #ffc107, #f9a825);
+  color: #1a1a2e;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(0.9rem, 1.3vw, 1.15rem);
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  animation: floatUp 1.5s ease forwards;
+  pointer-events: none;
+}
+
+/* Map & Done */
+.play-map-wrap, .play-done-wrap {
+  width: 100%;
+  height: 100%;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(8px, 1.5vh, 16px);
+  overflow: hidden;
+  box-sizing: border-box;
+  z-index: 1;
+}
+
+.play-map-card, .play-done-card {
+  max-width: 700px;
+  width: 100%;
+  max-height: calc(100dvh - 80px);
+  padding: clamp(12px, 1.8vh, 22px) clamp(14px, 2vw, 24px);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(8px, 1.2vh, 12px);
+  align-items: center;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+.play-map-title {
+  color: var(--gold);
+  margin: 0;
+  font-size: clamp(1.2rem, 2vw, 1.6rem);
+}
+
+.play-done-icon {
+  font-size: clamp(2.8rem, 5vw, 4.2rem);
+}
+
+.play-done-title {
+  color: var(--gold);
+  text-align: center;
+  margin: 0;
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+}
+
+.play-done-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.stat-pill {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-full);
+  padding: 6px 14px;
+  font-family: var(--font-display);
+  font-size: clamp(0.78rem, 0.95vw, 0.9rem);
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.play-done-cta {
+  font-size: clamp(0.95rem, 1.2vw + 0.1rem, 1.15rem);
+  padding: 12px 28px;
+}

@@ -1,0 +1,209 @@
+.reflect-wrap {
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(8px, 1.5vh, 16px);
+  overflow-y: auto;
+  box-sizing: border-box;
+  z-index: 1;
+}
+
+.reflect-card {
+  max-width: 660px;
+  width: 100%;
+  max-height: calc(100dvh - 80px);
+  padding: clamp(14px, 2vh, 24px) clamp(16px, 2.5vw, 28px);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(8px, 1.2vh, 12px);
+  box-sizing: border-box;
+}
+
+.reflect-header {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.reflect-badge {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--gold);
+  background: rgba(255, 193, 7, 0.12);
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  align-self: flex-start;
+}
+
+.reflect-title {
+  color: #fff;
+  margin: 0;
+  font-size: clamp(1.2rem, 2vw, 1.6rem);
+}
+
+.reflect-journal {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.reflect-label {
+  color: var(--text-secondary);
+  font-size: clamp(0.82rem, 1vw, 0.92rem);
+}
+
+.reflect-textarea {
+  width: 100%;
+  background: rgba(20, 20, 50, 0.7);
+  border: 1.5px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-md);
+  padding: 8px 12px;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  resize: none;
+  outline: none;
+  transition: var(--transition);
+  max-height: 80px;
+}
+.reflect-textarea:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 14px rgba(255, 193, 7, 0.25);
+}
+
+.reflect-stats {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 2px;
+}
+
+.reflect-stat-pill {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-full);
+  padding: 4px 12px;
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.reflect-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 4px;
+}
+
+/* ─── Trophy Screen ─────────────────────────────────────────────────────── */
+.trophy-card {
+  max-width: 660px;
+  width: 100%;
+  max-height: calc(100dvh - 80px);
+  padding: clamp(14px, 2vh, 24px) clamp(16px, 2.5vw, 28px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: clamp(8px, 1.2vh, 12px);
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+.trophy-icon {
+  font-size: clamp(2.8rem, 5vh, 4rem);
+  line-height: 1;
+}
+
+.trophy-title {
+  color: var(--gold);
+  margin: 0;
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+}
+
+.trophy-sub {
+  margin: 0;
+  font-size: clamp(0.95rem, 1.2vw, 1.1rem);
+}
+
+.trophy-stats {
+  display: flex;
+  justify-content: center;
+  gap: clamp(10px, 2vw, 16px);
+  flex-wrap: wrap;
+  margin: 4px 0;
+}
+
+.trophy-stat {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1.5px solid rgba(255, 193, 7, 0.3);
+  border-radius: var(--radius-md);
+  padding: 8px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-width: 100px;
+}
+
+.stat-value {
+  color: var(--gold);
+  font-size: clamp(1.4rem, 2.2vw, 1.8rem);
+}
+
+.stat-label {
+  color: var(--text-muted);
+  font-size: 0.72rem;
+}
+
+.trophy-stars {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  justify-content: center;
+  max-width: 440px;
+}
+
+.trophy-badges {
+  width: 100%;
+  margin-top: 2px;
+}
+
+.badge-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  margin-top: 4px;
+}
+
+.badge-pill {
+  background: rgba(255, 193, 7, 0.15);
+  border: 1px solid rgba(255, 193, 7, 0.4);
+  border-radius: var(--radius-full);
+  padding: 4px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.78rem;
+  color: #fff;
+}
+
+.badge-desc {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.trophy-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
